@@ -16,6 +16,25 @@ Stack: Python (FastAPI, SQLAlchemy, PostgreSQL) + React (Vite, Tailwind).
 
 ## Local setup
 
+For a one-command local start, install Docker with Compose, Python 3.11 or newer,
+Node.js and npm, then run from the repository root:
+
+```bash
+python3 scripts/run.py                 # Arch/Linux
+```
+
+```powershell
+py scripts/run.py                      # Windows PowerShell
+```
+
+The runner creates `.env` and a local JWT secret if needed, starts PostgreSQL,
+installs missing dependencies, seeds a new database, and starts the API and Vite.
+Press Ctrl+C to stop the two servers. Existing database records are preserved on
+restart. Use `--setup-only` to prepare without starting servers, `--seed` to
+explicitly rerun the demo seed, or `--skip-docker` for an existing database.
+
+### Manual setup
+
 From the repo root, create `.env` once with `Copy-Item .env.example .env` in PowerShell or `cp .env.example .env` in Bash. Start PostgreSQL with Docker Compose.
 
 ```sh

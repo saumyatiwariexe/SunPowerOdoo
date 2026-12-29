@@ -72,7 +72,7 @@ def send_invite(settings, email, password):
         "subject": "Your SunPower customer login details",
         "content": [{"type": "text/plain", "value":
             f"Your SunPower agent has invited you to My solar.\n\nSign-in email: {email}\n"
-            f"Password: {password}\nSign in: {link}\n\n"
+            f"Password: \nSign in: {link}\n\n"
             "No password setup or reset is required. Sign in for the first time within 24 hours. "
             "After your first sign-in, keep using these credentials. If this email expires before you sign in, ask your agent to resend it.\n\n"
             "View your installation, documents, warranties and service requests. "

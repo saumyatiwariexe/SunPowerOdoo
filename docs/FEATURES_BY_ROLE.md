@@ -33,7 +33,7 @@ Endpoints: `POST /leads/:id/survey` (schedule), `GET /surveys/mine`, `POST /surv
 
 ## 3. Warehouse , Owner: B
 Windows
-1. Stock dashboard: products, on-hand, low-stock badges (below reorder level).
+1. Stocandk dashboard: products, on-h, low-stock badges (below reorder level).
 2. Receive stock: choose product, enter quantity, scan or type serial numbers in bulk, purchase cost.
 3. Pick list: opens automatically after order confirmation; shows required lines (e.g., 1 inverter, 6 panels, 1 charge controller).
 4. Dispatch scan screen: scan or type serials per line; wrong or duplicate serial gives a clear error; progress bar per line; "Complete dispatch" enabled only when all required serials are scanned.

@@ -40,4 +40,4 @@ def next_number(db: Session, prefix: NumberPrefix | str) -> str:
         raise AppError("COUNTER_NOT_INITIALIZED", "Run the database seed before issuing numbers.", 503)
     counter.value += 1
     db.flush()
-    return f"{prefix}-{counter.value:04d}"
+    return f"{prefix}-{counter.value:04d}" 
